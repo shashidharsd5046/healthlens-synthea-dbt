@@ -1,0 +1,13 @@
+synthea:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: PGVOJHP-AD84474
+      user: SAMEENPUR
+      role: ACCOUNTADMIN
+      database: SYNTHEADATA
+      warehouse: COMPUTE_WH
+      schema: SYNTHEA
+      password: "{{ env_var('DBT_ENV_SECRET_SNOWFLAKE_PASSWORD') }}"
+      threads: 4

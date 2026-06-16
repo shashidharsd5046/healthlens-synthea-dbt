@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_patients
+    description: "Staged patients with cleaned names, cast dates, filtered to valid UUIDs"
+  - name: stg_encounters
+    description: "Staged encounters with cast dates"
+  - name: stg_conditions
+    description: "Staged conditions with cast start/stop dates"
+  - name: stg_observations
+    description: "Staged observations with LOINC codes and values"
+  - name: stg_medications
+    description: "Staged medications with start/stop dates"
+  - name: stg_procedures
+    description: "Staged procedures with cast dates"
+  - name: stg_careplans
+    description: "Staged careplans with start/stop dates"

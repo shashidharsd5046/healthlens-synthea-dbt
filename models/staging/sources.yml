@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: synthea_bronze
+    database: SYNTHEADATA
+    schema: SYNTHEA
+    tables:
+      - name: BRONZE_PATIENTS
+      - name: BRONZE_ENCOUNTERS
+      - name: BRONZE_CONDITIONS
+      - name: BRONZE_OBSERVATIONS
+      - name: BRONZE_MEDICATIONS
+      - name: BRONZE_PROCEDURES
+      - name: BRONZE_CAREPLANS

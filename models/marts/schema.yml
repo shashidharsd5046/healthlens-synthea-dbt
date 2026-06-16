@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: mart_disease_burden
+    description: "Patient-grain: total disease count, active conditions, active meds, recent encounters"
+  - name: mart_care_gaps
+    description: "Patient-condition grain: identifies care gaps (>365 days without visit)"
+  - name: mart_condition_obs_summary
+    description: "Condition + observation type: avg/median values for patients with each condition"

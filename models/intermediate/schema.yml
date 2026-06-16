@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: int_patients_enriched
+    description: "Patients with computed age, alive/deceased flag"
+  - name: int_chronic_conditions
+    description: "Filtered to chronic conditions from a defined code list, with duration"
+  - name: int_condition_encounters
+    description: "Conditions joined to encounters occurring after onset"
+  - name: int_latest_observations
+    description: "Latest observation value per patient per LOINC code"
+  - name: int_careplan_history
+    description: "SCD Type 2 model of care plans with valid_from, valid_to, is_current"
