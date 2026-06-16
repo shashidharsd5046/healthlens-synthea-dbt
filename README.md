@@ -10,7 +10,7 @@ This project organizes data transformation into a multi-layer dbt architecture, 
 
 ```mermaid
 graph TD
-    subgraph Raw Data Layer (Bronze)
+    subgraph "Raw Data Layer (Bronze)"
         B_P[Bronze Patients]
         B_E[Bronze Encounters]
         B_C[Bronze Conditions]
@@ -20,7 +20,7 @@ graph TD
         B_CP[Bronze Careplans]
     end
 
-    subgraph Staging Layer (Silver - Views)
+    subgraph "Staging Layer (Silver - Views)"
         stg_patients[stg_patients]
         stg_encounters[stg_encounters]
         stg_conditions[stg_conditions]
@@ -30,7 +30,7 @@ graph TD
         stg_careplans[stg_careplans]
     end
 
-    subgraph Intermediate Layer (Silver - Tables)
+    subgraph "Intermediate Layer (Silver - Tables)"
         int_pat[int_patients_enriched]
         int_latest_obs[int_latest_observations]
         int_chronic[int_chronic_conditions]
@@ -38,7 +38,7 @@ graph TD
         int_cp[int_careplan_history]
     end
 
-    subgraph Marts Layer (Gold - Tables)
+    subgraph "Marts Layer (Gold - Tables)"
         mart_db[mart_disease_burden]
         mart_cg[mart_care_gaps]
         mart_summary[mart_condition_obs_summary]
